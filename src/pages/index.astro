@@ -4,9 +4,9 @@ import Card from '../components/Card.astro';
 const title = "Luke's Blog";
 const identity = {
   firstName: "Luke",
-  country: "China",
+  country: "United States",
   occupation: "Frontend Developer",
-  hobbies: ["photography", "Music", "baseball"],
+  hobbies: ["photography", "Music", "basketball"],
 };
 const skills = ["JavaScript", "React", "Vue", "Webpack", "Git"];
 const happy = true;
@@ -49,8 +49,9 @@ const happy = true;
 		<p>Here are a few facts about me:</p>
 <ul>
   <li>My name is {identity.firstName}.</li>
-  <li>I live in {identity.country} and I work as a {identity.occupation}.</li>
-  <li>I previously worked in Shopee in Shenzhen, China.</li>
+  <li>I live in {identity.country} and I previously worked as a {identity.occupation}.</li>
+  <li>I previously worked at ByteDance in Hangzhou, China as a Junior Frontend Developer.</li>
+  <li>I previously worked at Shopee in Shenzhen, China as a Junior Frontend Developer.</li>
   {identity.hobbies.length >= 2 &&
     <li>Two of my hobbies are: {identity.hobbies[0]} and {identity.hobbies[1]}.</li>
   }
